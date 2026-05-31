@@ -1,0 +1,23 @@
+{
+  "name": "singlemotiongranular",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "prod:web": "vite build",
+    "build:dev": "suara build dev",
+    "build:prod": "suara build prod",
+    "install:dev": "suara install dev",
+    "install:prod": "suara install prod",
+    "uninstall:dev": "suara uninstall dev",
+    "uninstall:prod": "suara uninstall prod"
+  },
+  "dependencies": {
+    "vue": "^3.5.35"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.7",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.14"
+  }
+}

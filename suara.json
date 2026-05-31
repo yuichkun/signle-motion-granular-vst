@@ -1,0 +1,11 @@
+{
+  "mode": "dev",
+  "devUrl": "http://localhost:5173",
+  "assets": "www",
+  "name": "SingleMotionGranular",
+  "type": "instrument",
+  "category": "Instrument|Synth",
+  "page": "",
+  "processorUuid": "1A19CAACFE474EE0BB5E6E310E8C70C9",
+  "controllerUuid": "16DBD09DF2594665BF54D3D5E8560A00"
+}
