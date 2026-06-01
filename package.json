@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --port 1234",
     "prod:web": "vite build",
     "build:dev": "suara build dev",
     "build:prod": "suara build prod",

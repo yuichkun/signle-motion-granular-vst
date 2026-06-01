@@ -1,6 +1,6 @@
 {
   "mode": "dev",
-  "devUrl": "http://localhost:5173",
+  "devUrl": "http://localhost:1234",
   "assets": "www",
   "name": "SingleMotionGranular",
   "type": "instrument",
